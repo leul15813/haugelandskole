@@ -1,0 +1,8 @@
+{
+  "name": "Min Første App",
+  "short_name": "Appen",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff"
+}
